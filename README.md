@@ -1,26 +1,37 @@
+# Create Nestjs Middleware Module
+
+NestJS configured middleware module made simple
+
+<img alt="npm" src="https://img.shields.io/npm/v/create-nestjs-middleware-module" /> <img alt="npm" src="https://img.shields.io/npm/dm/create-nestjs-middleware-module" /> <img alt="GitHub branch checks state" src="https://badgen.net/github/checks/iamolegga/create-nestjs-middleware-module/master"> <img alt="Known Vulnerabilities" src="https://snyk.io/test/github/iamolegga/create-nestjs-middleware-module/badge.svg" /> <img alt="Libraries.io" src="https://img.shields.io/librariesio/release/npm/create-nestjs-middleware-module"> <img alt="Dependabot" src="https://badgen.net/github/dependabot/iamolegga/create-nestjs-middleware-module"> <img alt="Supported platforms: Express & Fastify" src="https://img.shields.io/badge/platforms-Express%20%26%20Fastify-green" />
+
+## Table of contents
+
+- [What is it?](#what-is-it)
+- [Install](#install)
+- [Usage](#usage)
+- [More examples](#more-examples)
+- [Notes](#notes)
+- [Migration](#migration)
+- [v0.5](#v05)
+
+---
+
 <h1 align="center">create-nestjs-middleware-module</h1>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/create-nestjs-middleware-module">
-    <img alt="npm" src="https://img.shields.io/npm/v/create-nestjs-middleware-module" />
   </a>
   <a href="https://www.npmjs.com/package/create-nestjs-middleware-module">
-    <img alt="npm" src="https://img.shields.io/npm/dm/create-nestjs-middleware-module" />
   </a>
   <a href="https://github.com/iamolegga/create-nestjs-middleware-module/actions">
-    <img alt="GitHub branch checks state" src="https://badgen.net/github/checks/iamolegga/create-nestjs-middleware-module/master">
   </a>
   <a href="https://qlty.sh/gh/iamolegga/projects/create-nestjs-middleware-module">
     <img src="https://qlty.sh/gh/iamolegga/projects/create-nestjs-middleware-module/coverage.svg" alt="Code Coverage" />
   </a>
   <a href="https://snyk.io/test/github/iamolegga/create-nestjs-middleware-module">
-    <img alt="Known Vulnerabilities" src="https://snyk.io/test/github/iamolegga/create-nestjs-middleware-module/badge.svg" />
   </a>
   <a href="https://libraries.io/npm/create-nestjs-middleware-module">
-    <img alt="Libraries.io" src="https://img.shields.io/librariesio/release/npm/create-nestjs-middleware-module">
   </a>
-  <img alt="Dependabot" src="https://badgen.net/github/dependabot/iamolegga/create-nestjs-middleware-module">
-  <img alt="Supported platforms: Express & Fastify" src="https://img.shields.io/badge/platforms-Express%20%26%20Fastify-green" />
 </p>
 
 <p align="center">NestJS configured middleware module made simple</p>
@@ -163,7 +174,6 @@ See examples of usage in `__tests__` folder or [nestjs-session](https://github.c
 ```ts
 import { createModule } from 'create-nestjs-middleware-module';
 
-
 interface Options {
   // ...
 }
@@ -241,3 +251,11 @@ set; paths excluded from the global prefix keep the middleware as before.
 <h2 align="center">Do you use this library?<br/>Don't be shy to give it a star! ★</h2>
 
 <h3 align="center">Also if you are into NestJS you might be interested in one of my <a href="https://github.com/iamolegga#nestjs">other NestJS libs</a>.</h3>
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
